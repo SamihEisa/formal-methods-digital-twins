@@ -1,0 +1,4 @@
+{"example":"valid_at_age_limit","commit_tick":1,"observation_tick":0,"approved_revision":1,"evidence_revision":1,"quality":"ok"}
+{"example":"stale_trace","commit_tick":2,"observation_tick":0,"approved_revision":1,"evidence_revision":1,"quality":"ok"}
+{"example":"replacement_trace","commit_tick":0,"observation_tick":0,"approved_revision":1,"evidence_revision":2,"quality":"ok"}
+{"example":"unknown_evidence","commit_tick":0,"observation_tick":0,"approved_revision":1,"evidence_revision":1,"quality":"unknown"}
